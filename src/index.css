@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070D19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Dark Mode Tile Filter for Leaflet */
+.dark-map .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(90%) contrast(95%);
+}
+
+.dark-map .leaflet-container {
+  background: #070D19 !important;
+  color: #f1f5f9;
+}
+
+.dark-map .leaflet-bar a {
+  background-color: #0F1A2F !important;
+  color: #00D8FF !important;
+  border-bottom: 1px solid #1E293B !important;
+}
+
+.dark-map .leaflet-bar a:hover {
+  background-color: #16253F !important;
+}
+
+.dark-map .leaflet-popup-content-wrapper {
+  background: #0F1A2F !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #1E293B;
+  border-radius: 8px;
+}
+
+.dark-map .leaflet-popup-tip {
+  background: #0F1A2F !important;
+}
+
+/* Pulse animation for active alerts */
+@keyframes alert-pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.2);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.6);
+  }
+}
+
+.animate-alert-pulse {
+  animation: alert-pulse 2s infinite ease-in-out;
+}
+
+/* Blur effects */
+.glassmorphism {
+  background: rgba(15, 26, 47, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(30, 41, 59, 0.5);
+}
